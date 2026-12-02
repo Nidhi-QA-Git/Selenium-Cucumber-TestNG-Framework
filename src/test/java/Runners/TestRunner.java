@@ -7,7 +7,11 @@ import org.testng.annotations.DataProvider;
 @CucumberOptions(
         features = "src/test/resources/Features",
         glue = {"stepDefinition", "Hooks"},
-        plugin = {"pretty"},
+        plugin = {
+                "pretty",
+                "html:target/cucumber-reports/cucumber.html",
+                "json:target/cucumber-reports/cucumber.json"
+        },
         monochrome = true
 )
 

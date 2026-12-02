@@ -21,23 +21,22 @@ pipeline {
             }
         }
 
-        stage('Execute Tests') {
-            steps {
-                bat 'mvn test'
-            }
-        }
-
-        stage('Publish Cucumber Report') {
-            steps {
-                publishHTML(target: [
-                    reportDir: 'target/cucumber-reports',
-                    reportFiles: 'cucumber.html',
-                    reportName: 'Cucumber HTML Report',
-                    keepAll: true,
-                    alwaysLinkToLastBuild: true,
-                    allowMissing: false
-                ])
-            }
-        }
+       stage('Execute Tests') {
+           steps {
+               bat 'mvn test'
+           }
+           post {
+               always {
+                   publishHTML(target: [
+                       reportDir: 'target/cucumber-reports',
+                       reportFiles: 'cucumber.html',
+                       reportName: 'Cucumber HTML Report',
+                       keepAll: true,
+                       alwaysLinkToLastBuild: true,
+                       allowMissing: true
+                   ])
+               }
+           }
+       }
     }
 }
