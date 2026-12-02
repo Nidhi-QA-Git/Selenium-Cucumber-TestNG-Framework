@@ -26,5 +26,18 @@ pipeline {
                 bat 'mvn test'
             }
         }
+
+        stage('Publish Cucumber Report') {
+            steps {
+                publishHTML(target: [
+                    reportDir: 'target/cucumber-reports',
+                    reportFiles: 'cucumber.html',
+                    reportName: 'Cucumber HTML Report',
+                    keepAll: true,
+                    alwaysLinkToLastBuild: true,
+                    allowMissing: false
+                ])
+            }
+        }
     }
 }
