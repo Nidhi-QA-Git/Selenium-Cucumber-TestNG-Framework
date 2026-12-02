@@ -11,7 +11,7 @@ Feature: Signup Functionality
     When user enters valid name "Tester"
     And user enters valid email "Tester04@yopmail.com"
     And user clicks on signup button
-#    Then user should be signup in successfully
+    Then user should be signup in successfully
 
 
   Scenario: Verify user able to enter account information successfully
