@@ -3,7 +3,7 @@ Feature: Signup Functionality
 
   Scenario: Verify user able to see "New User Signup!" on signup page
     Given user is on signup page
-    Then  user able to see "New User Signup!@@@@@@@@" on signup page
+    Then  user able to see "New User Signup!git status" on signup page
 
 
   Scenario: Verify user able to signup successfully
