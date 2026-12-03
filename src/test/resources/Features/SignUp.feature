@@ -20,7 +20,7 @@ Feature: Signup Functionality
     And user enters valid email "Tester06@yopmail.com"
     And user clicks on signup button
     Then user should be signup in successfully
-    And user should see "ENTER ACCOUNT INFORMATION" text
+    And user should see "ENTER ACCOUNT INFORMATION!!" text
     When user selects marital status
     And name field should be pre-filled
     And email field should be pre-filled
