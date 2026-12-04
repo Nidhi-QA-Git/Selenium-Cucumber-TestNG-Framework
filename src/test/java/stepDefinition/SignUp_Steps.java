@@ -17,8 +17,8 @@ public class SignUp_Steps {
 
     @Given("user is on signup page")
     public void userIsOnSignUpPage() {
-        driver = BaseClass.driver;
-        signup_page = new SignUp_Page(driver);
+        driver = BaseClass.getDriver();
+        signup_page = new SignUp_Page(BaseClass.getDriver());
     }
 
     @Then("user able to see {string} on signup page")

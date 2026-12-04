@@ -14,8 +14,8 @@ public class Login_Steps {
 
     @Given("user is on login page")
     public void userIsOnLoginPage() {
-        driver = BaseClass.driver;
-        loginPage = new Login_Page(driver);
+        driver = BaseClass.getDriver();
+        loginPage = new Login_Page(BaseClass.getDriver());
     }
 
     @When("user enters valid email and password")
