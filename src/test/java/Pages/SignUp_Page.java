@@ -30,6 +30,18 @@ public class SignUp_Page {
     By yearDropdown = By.xpath("//select[@id='years']");
     By newsletterChk = By.id("newsletter");
     By specialOffers = By.xpath("//input[@id='optin']");
+    By addressInformationTxt = By.xpath("//h2[contains(.,'Address Information')]");
+    By userFirstName = By.xpath("//input[@id = 'first_name']");
+    By userLastName = By.xpath("//input[@id = 'last_name']");
+    By userCompanyName = By.xpath("//input[@id = 'company']");
+    By userAddress = By.xpath("//input[@id = 'address1']");
+    By countryNme = By.xpath("//select[@id = 'country']");
+    By stateName = By.xpath("//input[@id = 'state']");
+    By city = By.xpath("//input[@id = 'city']");
+    By zipCode = By.xpath("//input[@id = 'zipcode']");
+    By mobileNumber = By.xpath("//input[@id = 'mobile_number']");
+    By createAccountButton = By.xpath("//button[@data-qa = 'create-account']");
+
 
 
 
@@ -94,5 +106,52 @@ public class SignUp_Page {
 
     public void specialOffersCheckBox(){
         driver.findElement(specialOffers).click();
+    }
+
+    public void addressText(String addressTxt){
+        String addressInformationText = driver.findElement(addressInformationTxt).getText();
+        Assert.assertEquals(addressInformationText, addressTxt);
+    }
+
+    public void userFirstName(String firstName){
+        driver.findElement(userFirstName).sendKeys(firstName);
+    }
+
+    public void userLastName(String lastName){
+        driver.findElement(userLastName).sendKeys(lastName);
+    }
+
+    public void userCompanyName(String companyName){
+        driver.findElement(userCompanyName).sendKeys(companyName);
+    }
+
+
+    public void userAddress(String address){
+        driver.findElement(userAddress).sendKeys(address);
+    }
+
+    public void countryName(String countryName){
+        Select selectCountry = new Select(driver.findElement(countryNme));
+        selectCountry.selectByVisibleText(String.valueOf(countryName));
+    }
+
+    public void stateName(String state){
+        driver.findElement(stateName).sendKeys(state);
+    }
+
+    public void cityName(String cityName){
+        driver.findElement(city).sendKeys(cityName);
+    }
+
+    public void zipCode(String zipcode){
+        driver.findElement(zipCode).sendKeys(zipcode);
+    }
+
+    public void mobileNumber(String phoneNumber){
+        driver.findElement(mobileNumber).sendKeys(phoneNumber);
+    }
+
+    public void createAccountBtn(){
+        driver.findElement(createAccountButton).click();
     }
 }

@@ -28,5 +28,23 @@ Feature: Signup Functionality
     And user selects the newsletter checkbox
     And user selects the special offers checkbox
 
+    Scenario: Verify user able to enter address details successfully
+      Given user is on signup page
+      When user enters valid name "Tester"
+      And user enters valid email "Tester06@yopmail.com"
+      And user clicks on signup button
+      Then user should be signup in successfully
+      And user should see "ADDRESS INFORMATION"
+      When user enter firstname "Tester"
+      And user enter lastname "Test"
+      And user enter company name "EY Technology"
+      Then user fill address "Street 12, EY Technology, Haryana"
+      And user select country name "India"
+      And user enter state name "Haryana"
+      And user enter city name "Chandigarh"
+      And user enter zipcode "132109"
+      And user enter mobile number "9988664322"
+      Then user clicks on create account button
+
 
 

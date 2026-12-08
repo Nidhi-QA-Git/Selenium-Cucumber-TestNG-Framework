@@ -82,4 +82,54 @@ public class SignUp_Steps {
         signup_page.specialOffersCheckBox();
     }
 
+    @And("user should see {string}")
+    public void isAddressTextDisplayed(String addressTxt){
+        signup_page.addressText(addressTxt);
+    }
+
+    @When("user enter firstname {string}")
+    public void enterFirstName(String firstName){
+        signup_page.userFirstName(firstName);
+    }
+
+    @And("user enter lastname {string}")
+    public void enterLastName(String lastName){
+        signup_page.userLastName(lastName);
+    }
+
+    @And("user enter company name {string}")
+    public void enterCompanyName(String companyName){
+        signup_page.userCompanyName(companyName);
+    }
+    @Then("user fill address {string}")
+    public void enterUserAddress(String address ){
+        signup_page.userAddress(address);
+    }
+
+    @And("user select country name {string}")
+    public void selectCountry(String countryName){
+        signup_page.countryName(countryName);
+    }
+    @And("user enter state name {string}")
+    public void enterState(String state){
+        signup_page.stateName(state);
+    }
+    @And("user enter city name {string}")
+    public void enterCityName(String cityName ){
+        signup_page.cityName(cityName);
+    }
+    @And("user enter zipcode {string}")
+    public void enterZipCode(String zipcode){
+        signup_page.zipCode(zipcode);
+    }
+    @And("user enter mobile number {string}")
+    public void enterMobileNumber(String phoneNumber){
+        signup_page.mobileNumber(phoneNumber);
+    }
+    @Then("user clicks on create account button")
+    public void clicksOnCreateButton(){
+        signup_page.createAccountBtn();
+    }
+
+
 }
