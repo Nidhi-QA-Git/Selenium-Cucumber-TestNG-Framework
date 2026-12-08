@@ -31,7 +31,7 @@ Feature: Signup Functionality
     Scenario: Verify user able to enter address details successfully
       Given user is on signup page
       When user enters valid name "Tester"
-      And user enters valid email "Tester07@yopmail.com"
+      And user enters valid email "Tester08@yopmail.com"
       And user clicks on signup button
       Then user should be signup in successfully
       And user should see "ADDRESS INFORMATION"
@@ -42,7 +42,7 @@ Feature: Signup Functionality
       And user select country name "India"
       And user enter state name "Haryana"
       And user enter city name "Chandigarh"
-      And user enter zipcode "132109"
+      And user enter zipcode "132112"
       And user enter mobile number "9988664322"
       Then user clicks on create account button
 
