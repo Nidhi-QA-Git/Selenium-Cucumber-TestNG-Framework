@@ -31,7 +31,7 @@ Feature: Signup Functionality
     Scenario: Verify user able to enter address details successfully
       Given user is on signup page
       When user enters valid name "Tester"
-      And user enters valid email "Tester06@yopmail.com"
+      And user enters valid email "Tester07@yopmail.com"
       And user clicks on signup button
       Then user should be signup in successfully
       And user should see "ADDRESS INFORMATION"
