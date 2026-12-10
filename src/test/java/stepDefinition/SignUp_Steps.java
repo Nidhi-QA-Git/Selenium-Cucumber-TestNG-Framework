@@ -56,15 +56,26 @@ public class SignUp_Steps {
         signup_page.maritalCheckBox();
     }
 
-    @And("name field should be pre-filled")
-    public void preFilledNameField(){
+    @And("name field should be pre-filled with {string} name")
+    public void preFilledNameField(String prefilledName) {
         String actualNameValue = signup_page.getNameValue();
-        Assert.assertEquals(actualNameValue, "Tester" );
+
+        System.out.println("Expected Name: " + prefilledName);
+        System.out.println("Actual Name: " + actualNameValue);
+
+        Assert.assertEquals(actualNameValue, prefilledName);
     }
-    @And("email field should be pre-filled")
-    public void preFilledEmailField(){
+
+    @And("email field should be pre-filled with {string} email")
+    public void preFilledEmailField(String prefilledEmail){
         String actualEmailValue = signup_page.getEmailValue();
-        Assert.assertEquals(actualEmailValue, "Tester06@yopmail.com" );
+        Assert.assertEquals(actualEmailValue, prefilledEmail );
+
+    }
+
+    @And("user enters strong password {string}")
+    public void enterStrongPassword(String password){
+        signup_page.setPassword(password);
     }
 
     @When("user select day {int}, month {int} and year {int}")

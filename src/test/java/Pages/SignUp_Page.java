@@ -25,6 +25,7 @@ public class SignUp_Page {
     By maritalOption = By.xpath("//div[@id = 'uniform-id_gender2']");
     By nameField = By.id("name");
     By emailField = By.id("email");
+    By passwordField = By.id("password");
     By dayDropdown = By.xpath("//select[@id='days']");
     By monthDropdown = By.xpath("//select[@id='months']");
     By yearDropdown = By.xpath("//select[@id='years']");
@@ -87,6 +88,10 @@ public class SignUp_Page {
 
     public String getEmailValue() {
         return driver.findElement(emailField).getAttribute("value");
+    }
+
+    public void setPassword(String password){
+        driver.findElement(passwordField).sendKeys(password);
     }
 
     public void selectDOB(int day, int month, int year){

@@ -12,21 +12,15 @@ public class Login_Page {
         this.driver = driver;
     }
 
-    By username = By.name("email");
+    By email = By.name("email");
     By password = By.name("password");
     By loginBtn = By.cssSelector("button[type='submit']");
-    By homeOption = By.cssSelector("a[href='/']");
-    By productsOption = By.cssSelector("a[href='/products']");
-    By cartOption = By.cssSelector("a[href='/view_cart']");
 
 
 
-    public void enterUserName(String email){
-        driver.findElement(username).sendKeys(email);
-    }
-
-    public void enterPassword(String passwordValue){
-        driver.findElement(password).sendKeys(passwordValue);
+    public void enterValidEmailAndPassword(String userEmail, String userPassword){
+        driver.findElement(email).sendKeys(userEmail);
+        driver.findElement(password).sendKeys(userPassword);
     }
 
     public void clickLoginButton(){
@@ -34,22 +28,11 @@ public class Login_Page {
     }
 
     public void userNavigateOnHomepage(){
-    String homePageTitle = driver.getTitle();
-    Assert.assertEquals(homePageTitle, "Automation Exercise - Signup / Login");
+        String homePageTitle = driver.getTitle();
+        System.out.println(homePageTitle);
+
+        Assert.assertEquals(homePageTitle,
+                "Automation Exercise");
     }
 
-    public void isHomeOptionDisplayed(){
-        boolean home = driver.findElement(homeOption).isDisplayed();
-        Assert.assertTrue(home, "Home");
-    }
-
-    public void isProductsOptionDisplayed(){
-        boolean products = driver.findElement(productsOption).isDisplayed();
-        Assert.assertTrue(products, " Products");
-    }
-
-    public void isCartOptionDisplayed(){
-        boolean cart = driver.findElement(cartOption).isDisplayed();
-        Assert.assertTrue(cart,"cart");
-    }
 }

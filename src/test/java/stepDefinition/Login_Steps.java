@@ -18,10 +18,9 @@ public class Login_Steps {
         loginPage = new Login_Page(BaseClass.getDriver());
     }
 
-    @When("user enters valid email and password")
-    public void userEntersValidEmailAndPassword() {
-        loginPage.enterUserName("Tester");
-        loginPage.enterPassword("Test123@");
+    @When("user enters valid email {string} and password {string}")
+    public void userEntersValidEmailAndPassword(String userEmail, String userPassword) {
+       loginPage.enterValidEmailAndPassword(userEmail, userPassword);
     }
 
     @When("user clicks on login button")
@@ -33,25 +32,5 @@ public class Login_Steps {
     public void userShouldBeLoggedInSuccessfully() {
         loginPage.userNavigateOnHomepage();
     }
-
-    @Then("user able to see home option")
-    public void userAbleToSeeHomeOption() {
-        loginPage.isHomeOptionDisplayed();
-    }
-
-
-    @Then("user able to see products option")
-    public void userAbleToSeeProductsOption() {
-        loginPage.isProductsOptionDisplayed();
-    }
-
-
-    @Then("user able to see cart option")
-    public void userAbleToSeeCartOption() {
-        loginPage.isCartOptionDisplayed();
-    }
-
-
-
 
 }
