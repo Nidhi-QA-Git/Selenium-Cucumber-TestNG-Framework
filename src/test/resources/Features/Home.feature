@@ -72,8 +72,8 @@ Feature: Home page Functionality
 
   Scenario: Verify video tutorials navigation link is working
     Given user is on login page
-    When user enters valid email "Tester14@yopmail.com" and password "Test@123"
+    When user enters valid email "Tester15@yopmail.com" and password "Test@123"
     And user clicks on login button
     And user navigate on home page
-    Then user able to clicks video tutorial0s0.5'p-;kp[ku87 navigation menu link
+    Then user able to clicks video tutorials navigation menu link
 
