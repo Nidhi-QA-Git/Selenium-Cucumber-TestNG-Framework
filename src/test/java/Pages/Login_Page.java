@@ -14,7 +14,7 @@ public class Login_Page {
 
     By email = By.name("email");
     By password = By.name("password");
-    By loginBtn = By.cssSelector("button[type='submit']");
+    By loginBtn = By.cssSelector("button[data-qa='login-button']");
 
 
 

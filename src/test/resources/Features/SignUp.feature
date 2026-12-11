@@ -9,7 +9,7 @@ Feature: Signup Functionality
   Scenario: Verify user able to signup successfully
     Given user is on signup page
     When user enters valid name "Tester"
-    And user enters valid email "Tester04@yopmail.com"
+    And user enters valid email "Tester17@yopmail.com"
     And user clicks on signup button
     Then user should be signup in successfully
 
@@ -17,13 +17,13 @@ Feature: Signup Functionality
   Scenario: Verify user able to enter account information successfully
     Given user is on signup page
     When user enters valid name "Tester"
-    And user enters valid email "Tester09@yopmail.com"
+    And user enters valid email "Tester18@yopmail.com"
     And user clicks on signup button
     Then user should be signup in successfully
     And user should see "ENTER ACCOUNT INFORMATION" text
     When user selects marital status
     And name field should be pre-filled with "Tester" name
-    And email field should be pre-filled with "Tester09@yopmail.com" email
+    And email field should be pre-filled with "Tester18@yopmail.com" email
     And user enters strong password "Test@123"
     When user select day 10, month 5 and year 2000
     And user selects the newsletter checkbox
@@ -32,7 +32,7 @@ Feature: Signup Functionality
     Scenario: Verify user able to enter address details successfully
       Given user is on signup page
       When user enters valid name "Tester"
-      And user enters valid email "Tester08@yopmail.com"
+      And user enters valid email "Tester19@yopmail.com"
       And user clicks on signup button
       Then user should be signup in successfully
       And user should see "ADDRESS INFORMATION"
@@ -51,11 +51,11 @@ Feature: Signup Functionality
 Scenario: User able to create his/her account successfully
   Given user is on signup page
   When user enters valid name "Tester"
-  And user enters valid email "Tester15@yopmail.com"
+  And user enters valid email "Tester20@yopmail.com"
   And user clicks on signup button
   When user selects marital status
   And name field should be pre-filled with "Tester" name
-  And email field should be pre-filled with "Tester15@yopmail.com" email
+  And email field should be pre-filled with "Tester20@yopmail.com" email
   And user enters strong password "Test@123"
   When user select day 10, month 5 and year 2000
   And user selects the newsletter checkbox

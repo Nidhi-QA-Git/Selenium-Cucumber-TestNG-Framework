@@ -75,5 +75,5 @@ Feature: Home page Functionality
     When user enters valid email "Tester14@yopmail.com" and password "Test@123"
     And user clicks on login button
     And user navigate on home page
-    Then user able to clicks video tutorials navigation menu link
+    Then user able to clicks video tutorial0s0.5'p-;kp[ku87 navigation menu link
 
