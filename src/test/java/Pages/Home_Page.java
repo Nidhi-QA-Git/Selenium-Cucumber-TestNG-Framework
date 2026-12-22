@@ -2,6 +2,7 @@ package Pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 
 public class Home_Page {
@@ -21,6 +22,13 @@ public class Home_Page {
     By apiTesting = By.cssSelector("a[href='/api_list']");
     By videoTutorial = By.xpath("//a[contains(text(),'Video Tutorials')]");
     By logo = By.xpath("//img[@alt='Website for automation practice']");
+    By womenCategory = By.xpath("//a[@href='#Women']");
+    By topsCategory = By.xpath("//div[@id='Women']//a[@href='/category_products/2']");
+    By viewProduct = By.xpath("//div[@class='choose']//a[@href='/product_details/1']");
+    By addToCartProduct = By.xpath("//a[@data-product-id = '1']");
+    By viewCart = By.xpath("//a[@href = '/view_cart']");
+    By menCategory = By.xpath("//a[@href='#Men']");
+    By kidsCategory = By.xpath("//a[@href='#Kids']");
 
 
 
@@ -79,5 +87,28 @@ public class Home_Page {
         Assert.assertTrue(videoTutorials,"Video Tutorials");
     }
 
+    public void chooseWomenUnderCategory(){
+        driver.findElement(womenCategory).click();
+    }
 
+    public void chooseTopsSection(){
+        driver.findElement(topsCategory).click();
+    }
+
+    public void viewProductDetails(){
+        driver.findElement(viewProduct).click();
+    }
+
+    public void addToCartProducts(){
+        driver.findElement(addToCartProduct).click();
+    }
+
+    public void viewCartLink(){
+        driver.findElement(viewCart).click();
+    }
+
+    public void viewCartPageNavigation(){
+        String viewCartPageTitle = driver.getTitle();
+        System.out.println(viewCartPageTitle);
+    }
 }

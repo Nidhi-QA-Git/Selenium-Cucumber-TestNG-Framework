@@ -51,11 +51,11 @@ Feature: Signup Functionality
 Scenario: User able to create his/her account successfully
   Given user is on signup page
   When user enters valid name "Tester"
-  And user enters valid email "Tester20@yopmail.com"
+  And user enters valid email "Tester33@yopmail.com"
   And user clicks on signup button
   When user selects marital status
   And name field should be pre-filled with "Tester" name
-  And email field should be pre-filled with "Tester20@yopmail.com" email
+  And email field should be pre-filled with "Tester33@yopmail.com" email
   And user enters strong password "Test@123"
   When user select day 10, month 5 and year 2000
   And user selects the newsletter checkbox

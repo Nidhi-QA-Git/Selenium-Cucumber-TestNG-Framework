@@ -81,6 +81,35 @@ public class Home_Steps {
         home_page.isVideoTutorialOptionClickable();
     }
 
+    @Then("user clicks on women option under category section")
+    public void chooseWomenCategory(){
+        home_page.chooseWomenUnderCategory();
+    }
+
+    @And("user clicks on tops field")
+    public void clickOnTopsSection(){
+        home_page.chooseTopsSection();
+    }
+
+    @Then("user clicks on view product option")
+    public void viewProductLink(){
+        home_page.viewProductDetails();
+    }
+
+    @And("user add to cart the products")
+    public void addToCartProducts(){
+        home_page.addToCartProducts();
+    }
+
+    @And("user clicks on view cart link")
+    public void clickOnViewCartLink(){
+        home_page.viewCartLink();
+    }
+
+    @And("user navigate on view cart page")
+    public void userIsOnViewCartPage(){
+        home_page.viewCartPageNavigation();
+    }
 
 
 

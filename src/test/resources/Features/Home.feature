@@ -77,3 +77,23 @@ Feature: Home page Functionality
     And user navigate on home page
     Then user able to clicks video tutorials navigation menu link
 
+Scenario: User able to add to cart product through women category
+  Given user is on login page
+  When user enters valid email "Tester15@yopmail.com" and password "Test@123"
+  And user clicks on login button
+  And user navigate on home page
+  Then user clicks on women option under category section
+  And user clicks on tops field
+  Then user clicks on view product option
+
+
+  Scenario: User able to see view cart product details
+    Given user is on login page
+    When user enters valid email "Tester15@yopmail.com" and password "Test@123"
+    And user clicks on login button
+    And user navigate on home page
+    Then user clicks on women option under category section
+    And user clicks on tops field
+    And user add to cart the products
+    And user clicks on view cart link
+    And user navigate on view cart page
